@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+   
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <form class="weatherform">
+        <input class = "cityInput" type="text" placeholder="Enter City Name">
+        <button type="submit">Get Weather</button>
+        
+    </form>
+    <button type="button" id="mapButton">Get Map</button>
+    <div class="output-container">
+        <div class="card" style="display: none;"></div>
+        <div id="map" style="height: 475px; width: 700px; display: none;"></div>
+    </div>
+        
+    </div>
+    <script src="weather.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,26 @@
+#countLb{
+    text-align: center;
+    font: Helvetica;
+    display: block;
+    font-size: 10em;
+}
+
+#btnContainer{
+    text-align: center;
+  
+}
+
+.buttons{
+    padding: 10px 20px;
+    font-size: 2em;
+    font: Helvetica;
+    color: white;
+    background-color: lightskyblue;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.buttons:hover {
+    background-color: darkblue;
+}

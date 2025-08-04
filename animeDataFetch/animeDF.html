@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Encyclopedia</title>
+    <link rel="stylesheet" href="animeDataFetch.css">
+</head>
+<body>
+    <h1 >AniKensaku</h1>
+    <input type="text" id="animeName" placeholder="Enter Anime Name">
+    <div id="loader" style="display: none;">⏳ Loading...</div>
+    <button id="animeFetch" onclick="fetchData()">Search Anime</button><br><br>
+    <ul id="animeSet"></ul>
+    <div id="style">
+         <label id="animeNameLabel"></label><br>
+         <img src="" id="animeNameImage" style="display: none;" onclick="fetchSandT()">
+         <p id="animeSynopsis" style="justify-content :center;"></p>
+         <label id="trailerLabel" style="display: none;">Trailer : </label><br>
+         <iframe id="animeTrailer" style="display: none;"></iframe>
+    </div>
+   
+    <script src="animeDF.js"></script>
+
+    
+</body>
+</html>

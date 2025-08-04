@@ -1,0 +1,32 @@
+#container{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+#diceBtn{
+    padding: 10px 15px;
+    margin: 0px;
+    border-radius: 10px;
+    border: none;
+    background-color: aqua;
+    cursor: pointer;
+}
+
+#diceBtn:hover{
+    background-color: aquamarine;
+
+}
+
+#numOFDice{
+    width: 100px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+#diceResult{
+    margin: 10px;
+}
+

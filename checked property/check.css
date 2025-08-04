@@ -1,0 +1,14 @@
+body{
+    text-align: center;
+    font-size: 2em;
+}
+
+#submitbtn{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px 20px;
+}
+
+
+.subclass:hover{
+    background-color: aqua;
+}

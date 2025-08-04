@@ -1,0 +1,52 @@
+body{
+    background-color: lightgrey;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h1{
+    color: blue;
+}
+
+form{
+    text-align: center;
+    background-color: azure;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px lightslategray;
+
+}
+
+#textbox{
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px lightslategray;
+}
+
+label{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+
+button{
+    margin-top: 15px;
+    background-color: bisque;
+    font-size: 1.5em;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px lightslategray;
+
+}
+
+button:hover{
+    background-color: peru;
+}
+
+
+
+

@@ -1,0 +1,14 @@
+body{
+   text-align: center;
+   display: block;
+}
+
+#myButton{
+    font: bold;
+    font-size: 3em;
+}
+
+.lb{
+    text-align: center;
+    font-size: 3em;
+}

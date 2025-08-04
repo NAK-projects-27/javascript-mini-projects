@@ -1,0 +1,121 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(78, 76, 74, 0.227);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.weatherForm{
+    margin: 20px;
+}
+
+.cityInput{
+    padding: 10px;
+    border-radius: 25px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: rgba(214, 156, 156, 0.179);
+    margin: 10px;
+    width: 300px;
+}
+
+button[type = "submit"]{
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    border-radius: 20px;
+    background-color: rgb(127, 255, 138);
+    border: none;
+    cursor: pointer;
+
+}
+
+button[type = "submit"]:hover{
+    background-color:  rgb(191, 255, 127);
+
+}
+
+button[type = "button"]{
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    border-radius: 20px;
+    background-color: rgb(127, 255, 138);
+    border: none;
+    cursor: pointer;
+
+}
+
+button[type = "button"]:hover{
+    background-color:  rgb(191, 255, 127);
+
+}
+
+.card{
+    background: linear-gradient(180deg, rgba(34, 194, 238, 0.861), rgba(250, 166, 10, 0.7));
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 3px 3px 5px black;
+    display: flex;
+    min-width: 300px;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+   
+    margin-top: 0px;
+    margin-bottom: 25px;
+
+}
+
+p{
+    font-size: 2rem;
+    margin: 5px 0px;
+}
+
+.cityDisplay, .tempDisplay{
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 25px ;
+
+}
+
+.humidityDiplay{
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.weatherDesc{
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.weatherEmoji{
+    margin: 0;
+    font-size: 7rem;
+}
+
+.errorDisplay{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: black;
+}
+
+.output-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+#map {
+    border-radius: 15px;
+    box-shadow: 3px 3px 5px black;
+}

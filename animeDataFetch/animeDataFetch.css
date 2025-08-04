@@ -1,0 +1,148 @@
+body{
+   
+    text-align: center;
+    color: rgba(8, 49, 49, 0.65);
+    background-color: rgba(64, 179, 192, 0.483);
+    
+}
+
+h1{
+    margin-top: 30px;
+    font-size: 5rem;
+    box-shadow: 10px 10px 15px rgba(118, 100, 84, 0.208);
+    border: none;
+    background-color: rgb(76, 144, 213);
+    color: black;
+    font-family: cursive;
+    
+}
+
+
+#animeName {
+      padding: 15px;
+      border-radius: 20px;
+      width: 60%;
+      max-width: 500px;
+      margin: 10px auto;
+      font-size: 16px;
+      border: none;
+    }
+
+ #animeFetch {
+      padding: 12px 20px;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+}
+#animeFetch:hover{
+    background-color: aliceblue;
+}
+
+
+#style {
+      background: linear-gradient(180deg,rgba(173, 216, 230, 0.514), rgba(144, 238, 144, 0.615));
+      padding: 50px;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.582);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+      border: none;
+      cursor: pointer;
+      
+    }
+
+    #style img {
+      width: 30%;
+      height: 30%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+
+#animeNameLabel {
+    font-size: 3rem;
+    color: rgba(9, 2, 2, 0.67);
+    font-family: cursive;
+
+}
+
+#animeSynopsis {
+    max-width: 700px;
+    text-align: justify;
+    padding: 0 20px;
+    line-height: 1.5;
+    color: rgb(85, 141, 190);
+    font-family: cursive;
+    font-size: 1.5rem;
+}
+
+#animeTrailer{
+    
+    width: 90%;
+    max-width: 700px;
+    height: 450px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    margin-top: 20px;
+
+}
+
+#animeSet{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+#animeSet li {
+  margin: 20px auto;
+  padding: 15px;
+  width: 60%;
+  border-radius: 25px;
+  background-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+
+}
+
+#animeSet li:hover{
+    color:rgb(6, 20, 16);
+    background-color: #77e9b7;
+    transform: scale(1.03);
+
+}
+
+#trailerLabel{
+    font-size: 3rem;
+    display: none;
+    color: rgb(119, 20, 211);
+    font-family: cursive;
+    font-weight: bold;
+   
+
+}
+
+.fade-in{
+    opacity : 0;
+    transform : translateY(20px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#loader {
+  font-size: 1.5rem;
+  color: darkblue;
+  margin: 20px;
+  font-family: cursive;
+}

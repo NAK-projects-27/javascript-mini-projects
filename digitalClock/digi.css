@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    background-image: url(bg2.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  
+}
+
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#clock{
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 7vh;
+    text-align: center;
+    color: whitesmoke;
+    backdrop-filter: blur(2px);
+    background-color: hsl(0, 0%, 100%, 0.1);
+}
